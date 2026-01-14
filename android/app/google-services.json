@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106528085952",
+    "project_id": "iwallet-production",
+    "storage_bucket": "iwallet-production.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106528085952:android:7070826cf5949f627c9a25",
+        "android_client_info": {
+          "package_name": "com.example.mobile_wallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChITlqAJk0Rtu3NpZw8zwPnAn2VcT24dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

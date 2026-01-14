@@ -1,0 +1,28 @@
+name: mobile_wallet_
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.2
+  speech_to_text: ^7.0.0
+  local_auth: ^2.3.0
+  permission_handler: ^11.3.1
+  cupertino_icons: ^1.0.8
+  # ADD THESE FOR FIREBASE:
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
